@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.FormReadyKB" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FBF9F2</item>
+        <item name="android:colorBackground">#FBF9F2</item>
+        <item name="android:statusBarColor">#FBF9F2</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>
